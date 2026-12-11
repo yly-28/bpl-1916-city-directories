@@ -35,7 +35,7 @@ Team: Katherine Beaty · Ashna Goel · Yanlun Li · Patrio (Rio) Marcus · Yanli
 | Deliverable | Where |
 | --- | --- |
 | Structured dataset (40 CSVs, 20-column schema) | Team repository → [`fa26/results/`](https://github.com/BU-Spark/ds-bpl-city-directories/tree/8faa1d2/fa26/results) · sample in [`data/samples/`](data/samples/) |
-| Geocoded CSV + GeoJSON + maps for both volumes | Team repository → [`fa26/geocoding_output/`](https://github.com/BU-Spark/ds-bpl-city-directories/tree/8faa1d2/fa26/geocoding_output) · maps in [`assets/maps/`](assets/maps/) and [`maps/`](maps/) |
+| Geocoded CSV + GeoJSON + maps for both volumes | Team repository → [`fa26/geocoding_output/`](https://github.com/BU-Spark/ds-bpl-city-directories/tree/8faa1d2/fa26/geocoding_output) · static maps in [`assets/maps/`](assets/maps/) · live interactive maps: [Vol. 1](https://yly-28.github.io/bpl-1916-city-directories/maps/vol1-interactive-map.html), [Vol. 2](https://yly-28.github.io/bpl-1916-city-directories/maps/vol2-interactive-map.html) |
 | Reproducible extraction pipeline (OCR → normalization → geocoding) | [`pipeline/`](pipeline/) (snapshot) · [how to rerun](docs/reproduce.md) |
 | Accuracy assessment with hand-transcribed ground truth | [`data/ground_truth/`](data/ground_truth/) · [results](docs/results.md#1-ocr-accuracy) |
 | Analysis answering the four base questions | [Results & findings](docs/results.md) |

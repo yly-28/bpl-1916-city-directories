@@ -63,7 +63,7 @@ Using location quotients, apparel, textile and leather trades concentrate in **S
 | **Residential density (Vol. 2)** | **Workplace density (Vol. 2)** |
 | ![](../assets/maps/vol2-residential-density.png) | ![](../assets/maps/vol2-workplace-density.png) |
 
-Interactive heatmaps: [`maps/vol1-interactive-map.html`](../maps/vol1-interactive-map.html), [`maps/vol2-interactive-map.html`](../maps/vol2-interactive-map.html) (download and open in a browser, or view through GitHub Pages).
+Interactive heatmaps (open in the browser): [Volume 1](https://yly-28.github.io/bpl-1916-city-directories/maps/vol1-interactive-map.html), [Volume 2](https://yly-28.github.io/bpl-1916-city-directories/maps/vol2-interactive-map.html). Source files: [`maps/`](../maps/).
 
 ### Q3. What share kept a house versus boarded?
 
